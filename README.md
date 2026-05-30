@@ -55,6 +55,10 @@ src/
 └── utils/          # Helper functions and constants
 ```
 
+## Author
+
+Ilya — [github.com/golyb11](https://github.com/golyb11)
+
 ## License
 
 MIT
